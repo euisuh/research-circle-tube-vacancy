@@ -5,5 +5,5 @@ type: software
 authors:
   - family-names: Jeong
     given-names: Euisuh
-repository-code: "https://github.com/euisuh/circle-tube-vacancy"
+repository-code: "https://github.com/euisuh/research-circle-tube-vacancy"
 license: MIT

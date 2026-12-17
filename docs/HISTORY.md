@@ -236,4 +236,5 @@ coverage-threshold theorem for every irrational (V_N→a² iff c≥πQκ(β), κ
 κ≥1+2/√5 with equality iff noble (docs/DISPERSION.md; adversarial review: no counterexample,
 minimality not found in literature). Rejected: Fable's "c_* = πQ × Niederreiter constant"
 (Niederreiter dispersion is on [0,1]; golden 1.1708 vs circular 1.894). Private GitHub repo
-euisuh/circle-tube-vacancy created (not public; flip at submission only with user approval).
+euisuh/circle-tube-vacancy created (private at first; since made public and renamed
+euisuh/research-circle-tube-vacancy).

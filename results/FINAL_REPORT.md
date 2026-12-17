@@ -56,4 +56,4 @@ two unread papers through library access.
   docs/reviews/DISPERSION_REVIEW.md: no counterexample; not found in literature).
 - Gap lemmas proved self-contained; Dzhalilov–Khomidov 2024 read: no overlap. Coelho 2004 still unread.
 - Venues (Fable): Uniform Distribution Theory, then Monatshefte für Mathematik; Acta Arithmetica borderline.
-- Repo: https://github.com/euisuh/circle-tube-vacancy (PRIVATE).
+- Repo: https://github.com/euisuh/research-circle-tube-vacancy (public).

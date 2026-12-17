@@ -53,9 +53,8 @@ results are not certified except the interval computations in `certify.py`.
 
 ## Working notes
 
-`AGENTS.md`, `docs/PLAN.md`, `docs/BIBLIOGRAPHY.md`, `docs/MATHEMATICS.md`,
-`docs/PROOF_AUDIT.md`, `docs/EXPERIMENTS.md` and `HANDOFF-codex-1.md` record the research
-process, including superseded statements; `docs/THEOREM.md` and the manuscript are current.
+`docs/PLAN.md`, `docs/BIBLIOGRAPHY.md`, `docs/MATHEMATICS.md`, `docs/PROOF_AUDIT.md` and
+`docs/EXPERIMENTS.md` record the research process, including superseded statements; `docs/THEOREM.md` and the manuscript are current.
 
 ## License and citation
 

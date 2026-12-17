@@ -7,3 +7,9 @@ manuscript/*.aux
 manuscript/*.log
 manuscript/*.out
 etc/
+
+# Coding-agent notes (keep out of the repo)
+AGENTS.md
+HANDOFF*.md
+CLAUDE_GOAL.md
+.claude/
