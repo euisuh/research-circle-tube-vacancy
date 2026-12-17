@@ -1,5 +1,9 @@
 # Second-round referee report: "Shrinking tubes around a circular billiard orbit" (revision of 14 Nov 2026)
 
+> **Note (2026-12-17):** this report describes the repository as it was when reviewed. It has since been
+> made public and renamed to https://github.com/euisuh/research-circle-tube-vacancy, so the visibility
+> item below is resolved.
+
 Reviewer: Claude Fable 5.1, 2026-11-14. Sources checked: `manuscript/main.tex` (417 lines),
 `manuscript/sections/{related,dephasing,gaplemmas,dispersion}.tex`, `manuscript/figures/geometry.tex`,
 the compiled `manuscript/main.pdf` (17 pages, built 18:09 after the last source edit; `main.log` read),

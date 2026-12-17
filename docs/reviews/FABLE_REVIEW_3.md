@@ -1,5 +1,9 @@
 # Third-round referee report and submission advice: "Shrinking tubes around a circular billiard orbit" (revision of 15 Nov 2026)
 
+> **Note (2026-12-17):** this report describes the repository as it was when reviewed. It has since been
+> made public and renamed to https://github.com/euisuh/research-circle-tube-vacancy, so the visibility
+> item below is resolved.
+
 Reviewer: Claude Fable 5.1, 2026-11-20. Sources: `manuscript/main.tex` (496 lines), `manuscript/sections/{related,dephasing,gaplemmas,dispersion}.tex`, the compiled `manuscript/main.pdf` (18 pages, built 2026-11-15 00:09 KST, same minute as the last source edit; read via `pdftotext`), `docs/reviews/FABLE_REVIEW_2.md`, `docs/reviews/READABILITY_CHANGES.md`, `docs/reviews/LIT_ROUND3.md`, and the live GitHub remote (`gh repo view`, `gh api .../contents`, `.../readme`, `.../releases`). Web checks on journals, AI policies and arXiv endorsement were done today; where I could not verify a figure on the journal's own page I say so.
 
 Labels: **classical**, **audited argument**, **gap**, **hypothesis**, as before. No proof was rerun numerically; Sections 5–7 and the statements of Theorems A–C were re-read against my round-2 derivations.
