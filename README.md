@@ -44,7 +44,7 @@ python3 -m unittest -v                     # 13 tests
 python3 certify.py 3000                    # exact gap law for N<=3000 + interval limits
 python3 circle_research.py --full --seed 20261115 --ns 4181 5574 --cs 1 2 --output results/reproduction
 python3 manuscript/make_figures.py && python3 manuscript/make_geometry.py
-(cd manuscript && pdflatex main.tex && pdflatex main.tex)
+(cd manuscript && pdflatex main.tex && pdflatex main.tex && pdflatex main.tex)
 ```
 
 The full Monte Carlo run uses 4,000,000 common points for both N, so the paired standard

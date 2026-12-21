@@ -53,9 +53,9 @@ print("row4 [ul(1+x),u]: mu_x atom0 only, mu_0 atom0:",ident([0],[0],claims[3][2
 print("row5 [u,u(1+x)]: mu_x atom0, mu_0 none:",ident([0],[],claims[4][2]))
 # row2 recheck properly: s in [ul^2(1+x), ul]: mu_x active: ell2 =ul^2(1+x)<s so atoms 0,1; mu_0: s<=ul so atoms 0,1 -> 
 # breakpoints continuity
-for k in range(5):
-    a_=claims[k][1]; 
-    print("cont at bp",k, sp.simplify(sp.simplify(claims[k][2].subs(s,a_)) - sp.simplify(claims[k+1][2].subs(s,a_))) if hasattr(claims[k][2],'subs') else sp.simplify(0-claims[k+1][2].subs(s,a_)))
+for k in range(len(claims)-1):
+    a_=claims[k][1]
+    print("cont at bp",k, sp.simplify(sp.sympify(claims[k][2]).subs(s,a_) - sp.sympify(claims[k+1][2]).subs(s,a_)))
 # Eell = pi
 print("E ell/u =",sp.simplify(sum(fi*ei for fi,ei in zip(f,ell))/u), " u*that-pi:",sp.simplify(u*lam*(1+lam**2)-sp.pi*0) )
 ul=sp.pi/(sp.sqrt(5)*lam**2); print(sp.simplify(sp.simplify(sum(fi*ei for fi,ei in zip(f,ell)).subs(u,ul))-sp.pi))
