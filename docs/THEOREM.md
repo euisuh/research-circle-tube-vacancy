@@ -90,7 +90,7 @@ For N large, |s_N(r)−c/q(r)|<η. Then the A.2 integral is ≤ (8η/π)·1 + Σ
 Limit order: α,c fixed → ε → mesh η (finite L) → K → N→∞ → K→∞ → η→0 → ε→0.
 No rate is claimed; the A.3 rate depends on the Diophantine nature of β.
 
-## Lemma B.1 (golden three-distance law, exact)
+## Lemma C.1 (golden three-distance law, exact)
 
 β=λ², λ=(√5−1)/2. For N=F_m+k, m≥3, 0≤k<F_{m−1}, the N gaps of {jβ mod 1: j<N} are
 λ^{m−2}, λ^{m−1}, λ^m with multiplicities F_{m−1}−k, F_{m−2}+k, k.
@@ -106,7 +106,7 @@ a translate of {2πjβ}, so their gaps are 2π times these.
 ## Theorem C (golden / noble angle: full limit set, liminf, threshold)
 
 Let β be golden (or any noble β∈(0,1/2), i.e. continued fraction eventually all 1's;
-see B.6). u=π/(√5λ²) (=πC). For x∈[0,λ] let μ_x be the probability law with atoms
+see C.6). u=π/(√5λ²) (=πC). For x∈[0,λ] let μ_x be the probability law with atoms
 ℓ_i=u(1+x)λ^i, weights f=(λ−x, λ²+x, x)/(1+x), i=0,1,2; Σf_iℓ_i=π. Put
 M_x(s)=π⁻¹ Σ_i f_i(ℓ_i−s)_+ and V(x,c)=a²+2∫_0^Q q M_x(c/q)² dq. Let c_*=Q·u/λ=πQ/(√5λ³).
 
@@ -118,9 +118,9 @@ For every c>0:
 4. In particular for Q·u ≤ c < c_* (≈3.4282 ≤ c < 5.5470 at the golden angle),
    lim inf V_N(c)=a² (outer annulus asymptotically fully covered along F_m) but lim sup>a².
 
-### B.2 Uniform reduction to x
+### C.2 Uniform reduction to x
 
-For N=F_m+k put x_N=k/F_m∈[0,F_{m−1}/F_m). By B.1, N·(half-gaps) take values
+For N=F_m+k put x_N=k/F_m∈[0,F_{m−1}/F_m). By C.1, N·(half-gaps) take values
 πF_mλ^{m−2}(1+x_N)λ^i with frequencies (F_{m−1}−k, F_{m−2}+k, k)/N. Since F_mλ^{m−2}→1/(√5λ²)
 and F_{m−1}/F_m→λ, F_{m−2}/F_m→λ², every atom and weight converges to its μ_{x_N} value
 uniformly in k. As y↦(y−s)_+ is 1-Lipschitz and weights are bounded,
@@ -132,7 +132,7 @@ x↦V(x,c) is continuous on [0,λ] (dominated convergence; integrand ≤ 2q). Th
 {k/F_m} become dense in [0,λ] and x_N∈[0,λ], so the limit set is V([0,λ],c). Parts 1, 2
 then follow from part 3 (V(F_m)=V(0,c)+o(1) since x=0).
 
-### B.3 Convex-order lemma
+### C.3 Convex-order lemma
 
 Write D(x,s)=π(M_x(s)−M_0(s)). Ordering of atoms for 0≤x≤λ:
 uλ²(1+x) ≤ uλ ≤ uλ(1+x) ≤ u ≤ u(1+x) (uses (1+x)λ ≤ 1). Using πM=E(ℓ−s)_+,
@@ -151,28 +151,28 @@ Eℓ=π, 1−λ=λ², 1/(1+λ)=λ:
 So D ≥ 0, i.e. μ_x dominates μ_0 in convex order; for 0<x<λ, D>0 on
 (uλ²(1+x), u(1+x)) \ {uλ(1+x)}, and D ≡ 0 for x∈{0,λ} (μ_λ=μ_0).
 
-### B.4 Strictness and threshold
+### C.4 Strictness and threshold
 
 V(x,c)−V(0,c)=2∫_0^Q q(M_x−M_0)(M_x+M_0)(c/q) dq ≥ 0. Substituting s=c/q, the integrand is
 positive exactly for s>c/Q inside the set where D>0. That set meets (c/Q,∞) in positive
 measure iff 0<x<λ and c/Q<u(1+x). Taking x↑λ gives strictness for some x iff c<Qu(1+λ)=c_*.
 For c ≥ c_*: c/Q ≥ u(1+x) ≥ every atom, so M_x(c/q)=0 for all q≤Q and V(x,c)=a² ∀x;
-by B.2 V_N(c)→a². Part 4: M_0(s)=0 for s ≥ u, so V(0,c)=a² iff c ≥ Qu. ∎
+by C.2 V_N(c)→a². Part 4: M_0(s)=0 for s ≥ u, so V(0,c)=a² iff c ≥ Qu. ∎
 
-### B.5 Certified values (results/certify-golden.json; mpmath interval, 50 digits)
+### C.5 Certified values (results/certify-golden.json; mpmath interval, 50 digits)
 
 V(0,1)=0.336226129522972286713858…, V(1/3,1)=0.338140371722238948759490…,
 V(0,2)=0.156461653859154412145164…, V(1/3,2)=0.162173010171056514663865…,
 c_*=5.547008255803426524554994…, a²=0.131315560960840049240879….
-Strictness itself is proved by B.4; intervals only certify the digits.
+Strictness itself is proved by C.4; intervals only certify the digits.
 
-### B.6 Noble extension
+### C.6 Noble extension
 
 If β has partial quotients a_{k+1}=1 for all k ≥ k_0, the same three-distance theorem
 gives, for N=q_k+s, 0≤s<q_{k−1}, gaps η_{k−1},η_k,η_{k−2} with counts N−q_{k−1}, s,
 q_{k−1}−s (η_j=‖q_jβ‖). With q_{k−1}/q_k→λ, η_k/η_{k−1}→λ and q_kη_{k−1}+q_{k−1}η_k=1
 one gets q_kη_{k−2}→1/(√5λ²), so x_N=s/q_k yields the same family μ_x; Theorem C holds with
-a=cos πβ, Q=sin πβ. (Index bookkeeping here is checked against B.1 only for golden; the
+a=cos πβ, Q=sin πβ. (Index bookkeeping here is checked against C.1 only for golden; the
 numerical check for a non-golden noble β is listed as an open verification item.)
 
 ## Theorem B (all irrational angles: uniform-gap envelope detects bounded type)
@@ -191,19 +191,19 @@ For every c>0:
 3. If a_k ≤ A₀ for all k and 0<c<πQ: lim inf_N V_N(c) ≥ V_δ(c)+κ with κ=κ(A₀,c,α)>0.
 Corollary: for any fixed c∈(0,πQ), β is badly approximable ⇔ lim inf V_N(c) > V_δ(c).
 
-### C.1 Finite-N Jensen bound (exact)
+### B.1 Finite-N Jensen bound (exact)
 Σ_j(g_j − 2s/N)_+ ≥ max(0, Σ_j(g_j − 2s/N)) = (2π−2s)_+, so m_N(s) ≥ M_δ(s):=(1−s/π)_+ for
 every N, s. Hence Ṽ_N(c) ≥ V_δ(c) exactly, and part 1 follows from Theorem A. For s ≤ π,
 2π(m_N(s) − M_δ(s)) = Σ_j(2s/N − g_j)_+ (mean-gap identity).
 
-### C.2 Two-distance times (from the three-distance theorem, our N-point convention)
+### B.2 Two-distance times (from the three-distance theorem, our N-point convention)
 For N = r q_k + q_{k−1}, 1≤r≤a_{k+1}: gaps η_k (count N−q_k) and η_{k−1}−(r−1)η_k
 (count q_k). [Leong Thm 3 with Leong's N'=N−1=(r−1)q_k+q_{k−1}+(q_k−1); sum check
 q_{k−1}η_k+q_kη_{k−1}=1.] Case r=a_k at level k−1 gives N=q_k: gaps η_{k−1}
 (count q_k−q_{k−1}) and η_{k−1}+η_k (count q_{k−1}). Standard bounds:
 1/(a_{k+1}+2) < q_kη_k < 1/a_{k+1}, q_kη_{k−1} = 1 − q_{k−1}η_k.
 
-### C.3 Unbounded case
+### B.3 Unbounded case
 Along k with a_{k+1}→∞ and N=q_k: both scaled gaps Nη_{k−1}, N(η_{k−1}+η_k) lie in
 (1−1/a_{k+1}, 1+1/a_{k+1}) (turn units), so sup_s|m_N − M_δ| → 0 and V_N(c)→V_δ(c).
 Along N=r q_k+q_{k−1}, r=⌈a_{k+1}/2⌉: Nη_k → 1/2 with frequency (N−q_k)/N → 1, while the
@@ -212,7 +212,7 @@ scaled length → ∞. Hence m_N(s) → (1/2 − s/π)_+ + 1/2 for each fixed s,
 convergence in q gives V_N(c)→W(c). M_W ≥ M_δ with strict inequality on (π/2,∞),
 which meets (c/Q,∞) for every c, so W(c)>V_δ(c).
 
-### C.4 Bounded case
+### B.4 Bounded case
 Non-degeneracy lemma: if a_k ≤ A₀ then for all large N the scaled gap law μ_N has two
 atoms of frequency ≥ ε and length ratio ≥ 1+ε, ε=1/((A₀+1)(A₀+2)). [Three-distance, our N-point convention (review fix): every N has a unique form
 N = r q_k + q_{k−1} + s, 1≤r≤a_{k+1}, 0≤s<q_k, with gaps A=η_k (count N−q_k),
@@ -236,6 +236,6 @@ q_k before large a_{k+1} → 0, mid-block excess grows; β=[0;3,2,2,…] excess 
 - No rate in Theorem A; no uniformity in α or c.
 - No statement for non-noble β. Numerically (scratch exploration, not saved as evidence)
   the deepest minima of Ṽ_N occur at convergent denominators for silver, e, π−3, √3-type
-  angles, but block-wise convex-order domination FAILS for those angles, so the B.3
+  angles, but block-wise convex-order domination FAILS for those angles, so the C.3
   argument does not extend. Open: is lim inf V_N always attained along two-distance times?
 - Not a physical-optics beam model; tubes are geometric.
